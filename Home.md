@@ -1,5 +1,3 @@
 # Welcome to the csim wiki!
 
-Contents:
-* [dev_blog]()
-* [usage]()
+In this wiki, I will be keeping an account of my development progress, and eventually also provide detailed usage instructions.
