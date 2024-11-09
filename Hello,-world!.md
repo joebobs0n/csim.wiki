@@ -1,4 +1,4 @@
-# Background
+## Background
 
 Over the last two days, I have done a lot of re-learning C++ since it's been about four years since I've done any C-style coding, and probably close to eight years since I've done any C++ (in my college classes). There's been a lot of google-ing and using Chat-GPT to get the information that I needed, but all-in-all, it's been mostly like riding a bicycle (a lot of crashing and wondering why I am so bad at this now).
 
@@ -13,16 +13,16 @@ While these are very handy, and I honestly love them, they've been a little tric
 
 <br>
 
-# Goals
+## Goals
 
-## My current goals for the immediate future are:
+### My current goals for the immediate future are:
 
 * Finish my coding framework (supplemental classes and functionality for general use). This includes things like:
   * Commandline argument parsing
   * Logging (printing messages to the screen -- I am particular when it comes to format)
   * Having sufficient exception handling for general cases
 
-## As for this project, I would like to do the following:
+### As for this project, I would like to do the following:
 
 * Create a simulator that can consume a spice like file and simulate 
   * When consuming the file, it should be able to identify and load circuits (high-level designs) that consist of sub-circuits (cells).
@@ -36,7 +36,7 @@ While these are very handy, and I honestly love them, they've been a little tric
     * Transient: Extension of state based sim since it will be many state sims for multiple "times."
     * Dynamic Power: A further extension of the transient analysis since it will be recording the amount of power that is being consumed during device switching (due to linear/saturation thresholds).
 
-## Other ideas:
+### Other ideas:
 
   * Allow devices to have multiple models (different technologies) allowing the user to simulate their circuits on different types of FETs
     * Possible options: [planar](https://en.wikipedia.org/wiki/Field-effect_transistor), [fin](https://en.wikipedia.org/wiki/Fin_field-effect_transistor), [gaa](https://en.wikipedia.org/wiki/Multigate_device#GAAFET), maybe even [BJT](https://en.wikipedia.org/wiki/Bipolar_junction_transistor)
@@ -46,7 +46,7 @@ While these are very handy, and I honestly love them, they've been a little tric
 
 <br>
 
-# Conclusion
+## Conclusion
 
 All-in-all, I am excited to be working on this as I think that it could be a lot of fun. Yes, I know that this simulator is extremely simple compared to the EDA tools that exist (heck, even compared to something like LTSpice), but I'm not doing it because I want to fill some hole in the market; I'm doing it because I think it'll be fun.
 
